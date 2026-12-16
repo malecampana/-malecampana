@@ -1,4 +1,3 @@
-
 # Hola, soy Malena Campana 👋
 ### Consultoría en Ciberseguridad & Protección de Datos | Seguridad Aplicada y Cumplimiento
 
