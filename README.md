@@ -1,5 +1,4 @@
-# -malecampana
-Seguridad web/API, endurecimiento de infraestructura y protección de datos personales por diseño.
+
 # Hola, soy Malena Campana 👋
 ### Consultoría en Ciberseguridad & Protección de Datos | Seguridad Aplicada y Cumplimiento
 
